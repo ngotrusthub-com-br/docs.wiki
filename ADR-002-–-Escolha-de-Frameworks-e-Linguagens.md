@@ -1,4 +1,4 @@
-# ADR 002 – Escolha de Frameworks e Linguagens
+## ADR 002 – Escolha de Frameworks e Linguagens
 
 **Status:** Proposto  
 **Data:** 24/07/2025  
