@@ -1,5 +1,3 @@
-# User Stories Essenciais (MUST) e Cenários BDD
-
 ## 1. Cadastro e Aprovação de ONGs
 
 ### User Story
